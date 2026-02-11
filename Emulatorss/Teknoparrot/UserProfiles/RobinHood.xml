@@ -1,0 +1,153 @@
+<?xml version='1.0' encoding='utf-8'?>
+<GameProfile>
+	<GamePath />
+	<TestMenuParameter />
+	<TestMenuIsExecutable>false</TestMenuIsExecutable>
+	<ExtraParameters />
+	<TestMenuExtraParameters />
+	<DevOnly>false</DevOnly>
+	<EmulationProfile>WartranTroopers</EmulationProfile>
+	<GameProfileRevision>10</GameProfileRevision>
+	<HasSeparateTestMode>false</HasSeparateTestMode>
+	<EmulatorType>TeknoParrot</EmulatorType>
+	<Is64Bit>false</Is64Bit>
+	<ExecutableName>game.exe</ExecutableName>
+	<Patreon>true</Patreon>
+	<InvertedMouseAxis>true</InvertedMouseAxis>
+	<GunGame>true</GunGame>
+	<xAxisMin>0</xAxisMin>
+	<xAxisMax>255</xAxisMax>
+	<yAxisMin>0</yAxisMin>
+	<yAxisMax>255</yAxisMax>
+	<ConfigValues>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Input API</FieldName>
+			<FieldValue>RawInput</FieldValue>
+			<FieldType>Dropdown</FieldType>
+			<FieldMin>0</FieldMin>
+			<FieldMax>0</FieldMax>
+			<FieldOptions>
+				<string>DirectInput</string>
+				<string>XInput</string>
+				<string>RawInput</string>
+			</FieldOptions>
+			<Hint>输入API</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Windowed</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+			<FieldMin>0</FieldMin>
+			<FieldMax>0</FieldMax>
+			<FieldOptions />
+			<Hint>窗口化</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>HideCursor</FieldName>
+			<FieldValue>1</FieldValue>
+			<FieldType>Bool</FieldType>
+			<FieldMin>0</FieldMin>
+			<FieldMax>0</FieldMax>
+			<FieldOptions />
+			<Hint>隐藏光标</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Use Relative Input</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+			<FieldMin>0</FieldMin>
+			<FieldMax>0</FieldMax>
+			<FieldOptions />
+			<Hint>使用相对输入</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Player 1 Relative Sensitivity</FieldName>
+			<FieldValue>8</FieldValue>
+			<FieldType>Slider</FieldType>
+			<FieldMin>1</FieldMin>
+			<FieldMax>50</FieldMax>
+			<FieldOptions />
+			<Hint>玩家1 相对灵敏度</Hint>
+		</FieldInformation>
+	</ConfigValues>
+	<JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Test</ButtonName>
+			<InputMapping>Test</InputMapping>
+			<Hint>测试</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Coin</ButtonName>
+			<InputMapping>Coin1</InputMapping>
+			<Hint>投币</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Admin SW</ButtonName>
+			<InputMapping>Service1</InputMapping>
+			<Hint>管理开关</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Advance SW</ButtonName>
+			<InputMapping>P1Button2</InputMapping>
+			<Hint>前进开关</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Spare SW</ButtonName>
+			<InputMapping>P1Button3</InputMapping>
+			<Hint>备用开关</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Select SW</ButtonName>
+			<InputMapping>P1Button4</InputMapping>
+			<Hint>选择开关</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Other SW</ButtonName>
+			<InputMapping>P1Button5</InputMapping>
+			<Hint>其他开关</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Gun X</ButtonName>
+			<InputMapping>Analog0</InputMapping>
+			<AnalogType>AnalogJoystick</AnalogType>
+			<HideWithRawInput>true</HideWithRawInput>
+			<Hint>玩家1 光枪 X轴</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Gun X Left</ButtonName>
+			<InputMapping>P1RelativeLeft</InputMapping>
+			<HideWithRawInput>true</HideWithRawInput>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<Hint>玩家1 光枪 X轴 左</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Gun X Right</ButtonName>
+			<InputMapping>P1RelativeRight</InputMapping>
+			<HideWithRawInput>true</HideWithRawInput>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<Hint>玩家1 光枪 X轴 右</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Light Gun</ButtonName>
+			<InputMapping>P1LightGun</InputMapping>
+			<HideWithDirectInput>true</HideWithDirectInput>
+			<HideWithXInput>true</HideWithXInput>
+			<Hint>玩家1 光枪</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Start</ButtonName>
+			<InputMapping>P1ButtonStart</InputMapping>
+			<Hint>玩家1 开始</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Trigger</ButtonName>
+			<InputMapping>P1Button1</InputMapping>
+			<Hint>玩家1 扳机</Hint>
+		</JoystickButtons>
+	</JoystickButtons>
+</GameProfile>

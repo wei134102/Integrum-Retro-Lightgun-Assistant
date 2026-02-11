@@ -1,0 +1,406 @@
+<?xml version='1.0' encoding='utf-8'?>
+<GameProfile>
+	<GamePath>..\..\games\TeknoParrot\shooter\Raccoon Rampage Arcade\RSGame\Binaries\Win64\RSGame-Win64-Shipping.exe</GamePath>
+	<TestMenuParameter />
+	<TestMenuIsExecutable>false</TestMenuIsExecutable>
+	<ExtraParameters />
+	<TestMenuExtraParameters />
+	<EmulationProfile>WartranTroopers</EmulationProfile>
+	<GameProfileRevision>8</GameProfileRevision>
+	<ExecutableName>RSGame-Win64-Shipping.exe</ExecutableName>
+	<HasSeparateTestMode>false</HasSeparateTestMode>
+	<EmulatorType>TeknoParrot</EmulatorType>
+	<Patreon>false</Patreon>
+	<Is64Bit>true</Is64Bit>
+	<InvertedMouseAxis>true</InvertedMouseAxis>
+	<GunGame>true</GunGame>
+	<xAxisMin>0</xAxisMin>
+	<xAxisMax>255</xAxisMax>
+	<yAxisMin>0</yAxisMin>
+	<yAxisMax>255</yAxisMax>
+	<ConfigValues>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Input API</FieldName>
+			<FieldValue>RawInput</FieldValue>
+			<FieldType>Dropdown</FieldType>
+			<FieldOptions>
+				<string>DirectInput</string>
+				<string>XInput</string>
+				<string>RawInput</string>
+			</FieldOptions>
+			<Hint>输入API</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Graphics</CategoryName>
+			<FieldName>DisplayMode</FieldName>
+			<FieldValue>Fullscreen Windowed</FieldValue>
+			<FieldType>Dropdown</FieldType>
+			<FieldOptions>
+				<string>Windowed</string>
+				<string>Fullscreen</string>
+				<string>Fullscreen Windowed</string>
+			</FieldOptions>
+			<Hint>显示模式</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Graphics</CategoryName>
+			<FieldName>Use Custom Resolution</FieldName>
+			<FieldValue>1</FieldValue>
+			<FieldType>Bool</FieldType>
+			<Hint>This will have NO affect in borderless windowed mode, as that will always use the desktop resolution! (新增，使用自定义分辨率)</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Graphics</CategoryName>
+			<FieldName>Resolution Width</FieldName>
+			<FieldValue>1920</FieldValue>
+			<FieldType>Text</FieldType>
+			<Hint>分辨率宽度</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Graphics</CategoryName>
+			<FieldName>Resolution Height</FieldName>
+			<FieldValue>1080</FieldValue>
+			<FieldType>Text</FieldType>
+			<Hint>分辨率高度</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Graphics</CategoryName>
+			<FieldName>Render Scale</FieldName>
+			<FieldValue>100</FieldValue>
+			<FieldType>Slider</FieldType>
+			<FieldMin>10</FieldMin>
+			<FieldMax>200</FieldMax>
+			<FieldOptions />
+			<Hint>Scales the internal render resolution without changing the size (and resolution of 2d elements). Set this lower if you are on a weak GPU, or higher if you are on a GPU much stronger than the cabinet. (新增，渲染缩放)</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Hide Cursor</FieldName>
+			<FieldValue>1</FieldValue>
+			<FieldType>Bool</FieldType>
+			<Hint>隐藏光标</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Direct Aim Mode</FieldName>
+			<FieldValue>1</FieldValue>
+			<FieldType>Bool</FieldType>
+			<Hint>Enable this to make the game ignore calibration data and instead use TP's raw input data for better accuracy. (新增，直接瞄准模式)</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Use Relative Input</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+			<Hint>使用相对输入</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Player 1 Relative Sensitivity</FieldName>
+			<FieldValue>8</FieldValue>
+			<FieldType>Slider</FieldType>
+			<FieldMin>1</FieldMin>
+			<FieldMax>50</FieldMax>
+			<FieldOptions />
+			<Hint>玩家1 相对灵敏度</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Player 2 Relative Sensitivity</FieldName>
+			<FieldValue>8</FieldValue>
+			<FieldType>Slider</FieldType>
+			<FieldMin>1</FieldMin>
+			<FieldMax>50</FieldMax>
+			<FieldOptions />
+			<Hint>玩家2 相对灵敏度</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Player 3 Relative Sensitivity</FieldName>
+			<FieldValue>8</FieldValue>
+			<FieldType>Slider</FieldType>
+			<FieldMin>1</FieldMin>
+			<FieldMax>50</FieldMax>
+			<FieldOptions />
+			<Hint>玩家3 相对灵敏度</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Player 4 Relative Sensitivity</FieldName>
+			<FieldValue>8</FieldValue>
+			<FieldType>Slider</FieldType>
+			<FieldMin>1</FieldMin>
+			<FieldMax>50</FieldMax>
+			<FieldOptions />
+			<Hint>玩家4 相对灵敏度</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>RunBeforeGame</FieldName>
+			<FieldValue>..\..\DemulShooter\RaccoonRampage.ahk</FieldValue>
+			<FieldType>Text</FieldType>
+		</FieldInformation>
+	</ConfigValues>
+	<JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Test / Test Menu Up</ButtonName>
+			<InputMapping>Test</InputMapping>
+			<Hint>测试 / 测试菜单 上</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Service / Test Menu Down</ButtonName>
+			<InputMapping>Service1</InputMapping>
+			<Hint>服务 / 测试菜单 下</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Enter</ButtonName>
+			<InputMapping>P1Button5</InputMapping>
+			<Hint>进入</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Credits P1</ButtonName>
+			<InputMapping>P1ButtonStart</InputMapping>
+			<Hint>玩家1 信用点</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Credits P2</ButtonName>
+			<InputMapping>P2ButtonStart</InputMapping>
+			<Hint>玩家2 信用点</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Credits P3</ButtonName>
+			<InputMapping>JvsTwoP1ButtonStart</InputMapping>
+			<Hint>玩家3 信用点</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Credits P4</ButtonName>
+			<InputMapping>JvsTwoP2ButtonStart</InputMapping>
+			<Hint>玩家4 信用点</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Gun X</ButtonName>
+			<InputMapping>Analog0</InputMapping>
+			<AnalogType>AnalogJoystick</AnalogType>
+			<HideWithRawInput>true</HideWithRawInput>
+			<HideWithRelativeAxis>true</HideWithRelativeAxis>
+			<Hint>玩家1 光枪 X轴</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Gun Y</ButtonName>
+			<InputMapping>Analog2</InputMapping>
+			<AnalogType>AnalogJoystickReverse</AnalogType>
+			<HideWithRawInput>true</HideWithRawInput>
+			<HideWithRelativeAxis>true</HideWithRelativeAxis>
+			<Hint>玩家1 光枪 Y轴</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Gun Y Up</ButtonName>
+			<InputMapping>P1RelativeUp</InputMapping>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<HideWithRawInput>true</HideWithRawInput>
+			<Hint>玩家1 光枪 Y轴 上</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Gun Y Down</ButtonName>
+			<InputMapping>P1RelativeDown</InputMapping>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<HideWithRawInput>true</HideWithRawInput>
+			<Hint>玩家1 光枪 Y轴 下</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Gun X Left</ButtonName>
+			<InputMapping>P1RelativeLeft</InputMapping>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<HideWithRawInput>true</HideWithRawInput>
+			<Hint>玩家1 光枪 X轴 左</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Gun X Right</ButtonName>
+			<InputMapping>P1RelativeRight</InputMapping>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<HideWithRawInput>true</HideWithRawInput>
+			<Hint>玩家1 光枪 X轴 右</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Light Gun</ButtonName>
+			<InputMapping>P1LightGun</InputMapping>
+			<HideWithDirectInput>true</HideWithDirectInput>
+			<HideWithXInput>true</HideWithXInput>
+			<Hint>玩家1 光枪</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Trigger</ButtonName>
+			<InputMapping>P1Button1</InputMapping>
+			<Hint>玩家1 扳机</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 2 Gun X</ButtonName>
+			<InputMapping>Analog4</InputMapping>
+			<AnalogType>AnalogJoystick</AnalogType>
+			<HideWithRawInput>true</HideWithRawInput>
+			<HideWithRelativeAxis>true</HideWithRelativeAxis>
+			<Hint>玩家2 光枪 X轴</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 2 Gun Y</ButtonName>
+			<InputMapping>Analog6</InputMapping>
+			<AnalogType>AnalogJoystickReverse</AnalogType>
+			<HideWithRawInput>true</HideWithRawInput>
+			<HideWithRelativeAxis>true</HideWithRelativeAxis>
+			<Hint>玩家2 光枪 Y轴</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 2 Gun Y Up</ButtonName>
+			<InputMapping>P2RelativeUp</InputMapping>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<HideWithRawInput>true</HideWithRawInput>
+			<Hint>玩家2 光枪 Y轴 上</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 2 Gun Y Down</ButtonName>
+			<InputMapping>P2RelativeDown</InputMapping>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<HideWithRawInput>true</HideWithRawInput>
+			<Hint>玩家2 光枪 Y轴 下</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 2 Gun X Left</ButtonName>
+			<InputMapping>P2RelativeLeft</InputMapping>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<HideWithRawInput>true</HideWithRawInput>
+			<Hint>玩家2 光枪 X轴 左</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 2 Gun X Right</ButtonName>
+			<InputMapping>P2RelativeRight</InputMapping>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<HideWithRawInput>true</HideWithRawInput>
+			<Hint>玩家2 光枪 X轴 右</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 2 Light Gun</ButtonName>
+			<InputMapping>P2LightGun</InputMapping>
+			<HideWithDirectInput>true</HideWithDirectInput>
+			<HideWithXInput>true</HideWithXInput>
+			<Hint>玩家2 光枪</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 2 Trigger</ButtonName>
+			<InputMapping>P2Button1</InputMapping>
+			<Hint>玩家2 扳机</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 3 Gun X</ButtonName>
+			<InputMapping>Analog8</InputMapping>
+			<AnalogType>AnalogJoystick</AnalogType>
+			<HideWithRawInput>true</HideWithRawInput>
+			<HideWithRelativeAxis>true</HideWithRelativeAxis>
+			<Hint>玩家3 光枪 X轴</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 3 Gun Y</ButtonName>
+			<InputMapping>Analog10</InputMapping>
+			<AnalogType>AnalogJoystickReverse</AnalogType>
+			<HideWithRawInput>true</HideWithRawInput>
+			<HideWithRelativeAxis>true</HideWithRelativeAxis>
+			<Hint>玩家3 光枪 Y轴</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 3 Gun Y Up</ButtonName>
+			<InputMapping>P3RelativeUp</InputMapping>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<HideWithRawInput>true</HideWithRawInput>
+			<Hint>玩家3 光枪 Y轴 上</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 3 Gun Y Down</ButtonName>
+			<InputMapping>P3RelativeDown</InputMapping>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<HideWithRawInput>true</HideWithRawInput>
+			<Hint>玩家3 光枪 Y轴 下</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 3 Gun X Left</ButtonName>
+			<InputMapping>P3RelativeLeft</InputMapping>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<HideWithRawInput>true</HideWithRawInput>
+			<Hint>玩家3 光枪 X轴 左</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 3 Gun X Right</ButtonName>
+			<InputMapping>P3RelativeRight</InputMapping>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<HideWithRawInput>true</HideWithRawInput>
+			<Hint>玩家3 光枪 X轴 右</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 3 Light Gun</ButtonName>
+			<InputMapping>P3LightGun</InputMapping>
+			<HideWithDirectInput>true</HideWithDirectInput>
+			<HideWithXInput>true</HideWithXInput>
+			<Hint>玩家3 光枪</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 3 Trigger</ButtonName>
+			<InputMapping>JvsTwoP1Button1</InputMapping>
+			<Hint>玩家3 扳机</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 4 Gun X</ButtonName>
+			<InputMapping>Analog12</InputMapping>
+			<AnalogType>AnalogJoystick</AnalogType>
+			<HideWithRawInput>true</HideWithRawInput>
+			<HideWithRelativeAxis>true</HideWithRelativeAxis>
+			<Hint>玩家4 光枪 X轴</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 4 Gun Y</ButtonName>
+			<InputMapping>Analog14</InputMapping>
+			<AnalogType>AnalogJoystickReverse</AnalogType>
+			<HideWithRawInput>true</HideWithRawInput>
+			<HideWithRelativeAxis>true</HideWithRelativeAxis>
+			<Hint>玩家4 光枪 Y轴</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 4 Gun Y Up</ButtonName>
+			<InputMapping>P4RelativeUp</InputMapping>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<HideWithRawInput>true</HideWithRawInput>
+			<Hint>玩家4 光枪 Y轴 上</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 4 Gun Y Down</ButtonName>
+			<InputMapping>P4RelativeDown</InputMapping>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<HideWithRawInput>true</HideWithRawInput>
+			<Hint>玩家4 光枪 Y轴 下</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 4 Gun X Left</ButtonName>
+			<InputMapping>P4RelativeLeft</InputMapping>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<HideWithRawInput>true</HideWithRawInput>
+			<Hint>玩家4 光枪 X轴 左</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 4 Gun X Right</ButtonName>
+			<InputMapping>P4RelativeRight</InputMapping>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<HideWithRawInput>true</HideWithRawInput>
+			<Hint>玩家4 光枪 X轴 右</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 4 Light Gun</ButtonName>
+			<InputMapping>P4LightGun</InputMapping>
+			<HideWithDirectInput>true</HideWithDirectInput>
+			<HideWithXInput>true</HideWithXInput>
+			<Hint>玩家4 光枪</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 4 Trigger</ButtonName>
+			<InputMapping>JvsTwoP2Button1</InputMapping>
+			<Hint>玩家4 扳机</Hint>
+		</JoystickButtons>
+	</JoystickButtons>
+</GameProfile>

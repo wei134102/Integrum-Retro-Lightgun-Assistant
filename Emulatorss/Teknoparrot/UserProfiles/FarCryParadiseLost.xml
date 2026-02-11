@@ -1,0 +1,312 @@
+<?xml version='1.0' encoding='utf-8'?>
+<GameProfile>
+	<GamePath>..\..\games\TeknoParrot\shooter\Far Cry Paradise Lost\FarCry_r.exe</GamePath>
+	<TestMenuParameter />
+	<TestMenuIsExecutable>false</TestMenuIsExecutable>
+	<ExtraParameters />
+	<TestMenuExtraParameters />
+	<EmulationProfile>FarCry</EmulationProfile>
+	<GameProfileRevision>14</GameProfileRevision>
+	<HasSeparateTestMode>false</HasSeparateTestMode>
+	<EmulatorType>TeknoParrot</EmulatorType>
+	<ExecutableName>FarCry_r.exe</ExecutableName>
+	<InvertedMouseAxis>true</InvertedMouseAxis>
+	<GunGame>true</GunGame>
+	<xAxisMin>0</xAxisMin>
+	<xAxisMax>255</xAxisMax>
+	<yAxisMin>0</yAxisMin>
+	<yAxisMax>255</yAxisMax>
+	<ConfigValues>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Input API</FieldName>
+			<FieldValue>RawInput</FieldValue>
+			<FieldType>Dropdown</FieldType>
+			<FieldOptions>
+				<string>DirectInput</string>
+				<string>XInput</string>
+				<string>RawInput</string>
+			</FieldOptions>
+			<Hint>输入API</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>FreePlay</FieldName>
+			<FieldValue>1</FieldValue>
+			<FieldType>Bool</FieldType>
+			<Hint>免费游戏</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Windowed</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+			<Hint>窗口化</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>CustomResolution</FieldName>
+			<FieldValue>1</FieldValue>
+			<FieldType>Bool</FieldType>
+			<Hint>自定义分辨率</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>ResolutionWidth</FieldName>
+			<FieldValue>1920</FieldValue>
+			<FieldType>Text</FieldType>
+			<Hint>分辨率宽度</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>ResolutionHeight</FieldName>
+			<FieldValue>1080</FieldValue>
+			<FieldType>Text</FieldType>
+			<Hint>分辨率高度</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>HideCursor</FieldName>
+			<FieldValue>1</FieldValue>
+			<FieldType>Bool</FieldType>
+			<Hint>隐藏光标</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Use Relative Input</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+			<Hint>使用相对输入</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Player 1 Relative Sensitivity</FieldName>
+			<FieldValue>8</FieldValue>
+			<FieldType>Slider</FieldType>
+			<FieldMin>1</FieldMin>
+			<FieldMax>50</FieldMax>
+			<FieldOptions />
+			<Hint>玩家1 相对灵敏度</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Player 2 Relative Sensitivity</FieldName>
+			<FieldValue>8</FieldValue>
+			<FieldType>Slider</FieldType>
+			<FieldMin>1</FieldMin>
+			<FieldMax>50</FieldMax>
+			<FieldOptions />
+			<Hint>玩家2 相对灵敏度</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Cheats</CategoryName>
+			<FieldName>Enable</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+			<Hint>启用</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Cheats</CategoryName>
+			<FieldName>P1 Unlimited Health</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+			<Hint>P1 无限生命</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Cheats</CategoryName>
+			<FieldName>P2 Unlimited Health</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+			<Hint>P2 无限生命</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Score</CategoryName>
+			<FieldName>Enable Submission</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+			<FieldOptions />
+			<Hint>启用提交</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Score</CategoryName>
+			<FieldName>Enable GUI</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+			<FieldOptions />
+			<Hint>启用图形界面</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Score</CategoryName>
+			<FieldName>Enable Capture</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+			<FieldOptions />
+			<Hint>启用捕获</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>RunBeforeGame</FieldName>
+			<FieldValue>..\..\DemulShooter\FarCryParadiseLost.ahk</FieldValue>
+			<FieldType>Text</FieldType>
+		</FieldInformation>
+	</ConfigValues>
+	<JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Coin Chute</ButtonName>
+			<InputMapping>Coin1</InputMapping>
+			<Hint>投币口</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Test</ButtonName>
+			<InputMapping>Test</InputMapping>
+			<Hint>测试</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Select</ButtonName>
+			<InputMapping>Service1</InputMapping>
+			<Hint>选择</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Menu Up</ButtonName>
+			<InputMapping>P1Button5</InputMapping>
+			<Hint>菜单 上</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Menu Down</ButtonName>
+			<InputMapping>P1Button6</InputMapping>
+			<Hint>菜单 下</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Gun X</ButtonName>
+			<InputMapping>Analog0</InputMapping>
+			<AnalogType>AnalogJoystick</AnalogType>
+			<HideWithRawInput>true</HideWithRawInput>
+			<HideWithRelativeAxis>true</HideWithRelativeAxis>
+			<Hint>玩家1 光枪 X轴</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Gun Y</ButtonName>
+			<InputMapping>Analog2</InputMapping>
+			<AnalogType>AnalogJoystickReverse</AnalogType>
+			<HideWithRawInput>true</HideWithRawInput>
+			<HideWithRelativeAxis>true</HideWithRelativeAxis>
+			<Hint>玩家1 光枪 Y轴</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Gun Y Up</ButtonName>
+			<InputMapping>P1RelativeUp</InputMapping>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<HideWithRawInput>true</HideWithRawInput>
+			<Hint>玩家1 光枪 Y轴 上</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Gun Y Down</ButtonName>
+			<InputMapping>P1RelativeDown</InputMapping>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<HideWithRawInput>true</HideWithRawInput>
+			<Hint>玩家1 光枪 Y轴 下</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Gun X Left</ButtonName>
+			<InputMapping>P1RelativeLeft</InputMapping>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<HideWithRawInput>true</HideWithRawInput>
+			<Hint>玩家1 光枪 X轴 左</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Gun X Right</ButtonName>
+			<InputMapping>P1RelativeRight</InputMapping>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<HideWithRawInput>true</HideWithRawInput>
+			<Hint>玩家1 光枪 X轴 右</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Start</ButtonName>
+			<InputMapping>P1Button2</InputMapping>
+			<Hint>玩家1 开始</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Light Gun</ButtonName>
+			<InputMapping>P1LightGun</InputMapping>
+			<HideWithDirectInput>true</HideWithDirectInput>
+			<HideWithXInput>true</HideWithXInput>
+			<Hint>玩家1 光枪</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Trigger</ButtonName>
+			<InputMapping>P1Button1</InputMapping>
+			<Hint>玩家1 扳机</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Grenade</ButtonName>
+			<InputMapping>P1Button4</InputMapping>
+			<Hint>玩家1 手榴弹</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 2 Gun X</ButtonName>
+			<InputMapping>Analog4</InputMapping>
+			<AnalogType>AnalogJoystick</AnalogType>
+			<HideWithRawInput>true</HideWithRawInput>
+			<HideWithRelativeAxis>true</HideWithRelativeAxis>
+			<Hint>玩家2 光枪 X轴</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 2 Gun Y</ButtonName>
+			<InputMapping>Analog6</InputMapping>
+			<AnalogType>AnalogJoystickReverse</AnalogType>
+			<HideWithRawInput>true</HideWithRawInput>
+			<HideWithRelativeAxis>true</HideWithRelativeAxis>
+			<Hint>玩家2 光枪 Y轴</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 2 Gun Y Up</ButtonName>
+			<InputMapping>P2RelativeUp</InputMapping>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<HideWithRawInput>true</HideWithRawInput>
+			<Hint>玩家2 光枪 Y轴 上</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 2 Gun Y Down</ButtonName>
+			<InputMapping>P2RelativeDown</InputMapping>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<HideWithRawInput>true</HideWithRawInput>
+			<Hint>玩家2 光枪 Y轴 下</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 2 Gun X Left</ButtonName>
+			<InputMapping>P2RelativeLeft</InputMapping>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<HideWithRawInput>true</HideWithRawInput>
+			<Hint>玩家2 光枪 X轴 左</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 2 Gun X Right</ButtonName>
+			<InputMapping>P2RelativeRight</InputMapping>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<HideWithRawInput>true</HideWithRawInput>
+			<Hint>玩家2 光枪 X轴 右</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 2 Start</ButtonName>
+			<InputMapping>P2Button2</InputMapping>
+			<Hint>玩家2 开始</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 2 Light Gun</ButtonName>
+			<InputMapping>P2LightGun</InputMapping>
+			<HideWithDirectInput>true</HideWithDirectInput>
+			<HideWithXInput>true</HideWithXInput>
+			<Hint>玩家2 光枪</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 2 Trigger</ButtonName>
+			<InputMapping>P2Button1</InputMapping>
+			<Hint>玩家2 扳机</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 2 Grenade</ButtonName>
+			<InputMapping>P2Button4</InputMapping>
+			<Hint>玩家2 手榴弹</Hint>
+		</JoystickButtons>
+	</JoystickButtons>
+</GameProfile>

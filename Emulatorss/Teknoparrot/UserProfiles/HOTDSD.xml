@@ -1,0 +1,343 @@
+<?xml version='1.0' encoding='utf-8'?>
+<GameProfile>
+	<GamePath>..\..\games\TeknoParrot\shooter\House of the Dead Scarlet Dawn\Hodzero\WindowsNoEditor\Hodzero\Binaries\Win64\Hodzero-Win64-Shipping.exe</GamePath>
+	<GamePath2 />
+	<ExecutableName>Hodzero-Win64-Shipping.exe</ExecutableName>
+	<ExecutableName2>amdaemon.exe</ExecutableName2>
+	<HasTwoExecutables>true</HasTwoExecutables>
+	<LaunchSecondExecutableFirst>true</LaunchSecondExecutableFirst>
+	<TestMenuParameter />
+	<TestMenuIsExecutable>false</TestMenuIsExecutable>
+	<ExtraParameters />
+	<TestMenuExtraParameters />
+	<EmulationProfile>ALLSHOTDSD</EmulationProfile>
+	<GameProfileRevision>21</GameProfileRevision>
+	<Is64Bit>true</Is64Bit>
+	<HasSeparateTestMode>false</HasSeparateTestMode>
+	<EmulatorType>TeknoParrot</EmulatorType>
+	<InvertedMouseAxis>true</InvertedMouseAxis>
+	<GunGame>true</GunGame>
+	<xAxisMin>0</xAxisMin>
+	<xAxisMax>255</xAxisMax>
+	<yAxisMin>0</yAxisMin>
+	<yAxisMax>255</yAxisMax>
+	<ConfigValues>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Input API</FieldName>
+			<FieldValue>RawInput</FieldValue>
+			<FieldType>Dropdown</FieldType>
+			<FieldOptions>
+				<string>DirectInput</string>
+				<string>XInput</string>
+				<string>RawInput</string>
+			</FieldOptions>
+			<Hint>输入API</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>FreePlay</FieldName>
+			<FieldValue>1</FieldValue>
+			<FieldType>Bool</FieldType>
+			<Hint>免费游戏</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Windowed</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+			<Hint>窗口化</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>HideCursor</FieldName>
+			<FieldValue>1</FieldValue>
+			<FieldType>Bool</FieldType>
+			<Hint>隐藏光标</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Scale Menu By Resolution</FieldName>
+			<FieldValue>1</FieldValue>
+			<FieldType>Bool</FieldType>
+			<Hint>按分辨率缩放菜单</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Crosshairs</CategoryName>
+			<FieldName>Enable Native</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+			<Hint>启用原生</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Crosshairs</CategoryName>
+			<FieldName>Enable Custom</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+			<Hint>Place P1.png/P2.png into game folder (新增，启用自定义)</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Border</CategoryName>
+			<FieldName>Enable Custom</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+			<Hint>Place Border.png into game folder (新增，启用自定义)</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Use Relative Input</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+			<Hint>使用相对输入</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Player 1 Relative Sensitivity</FieldName>
+			<FieldValue>8</FieldValue>
+			<FieldType>Slider</FieldType>
+			<FieldMin>1</FieldMin>
+			<FieldMax>50</FieldMax>
+			<FieldOptions />
+			<Hint>玩家1 相对灵敏度</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Player 2 Relative Sensitivity</FieldName>
+			<FieldValue>8</FieldValue>
+			<FieldType>Slider</FieldType>
+			<FieldMin>1</FieldMin>
+			<FieldMax>50</FieldMax>
+			<FieldOptions />
+			<Hint>玩家2 相对灵敏度</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Cheats</CategoryName>
+			<FieldName>Enable</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+			<Hint>启用</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Cheats</CategoryName>
+			<FieldName>P1 Unlimited Health</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+			<Hint>P1 无限生命</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Cheats</CategoryName>
+			<FieldName>P1 Unlimited Ammo</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+			<Hint>P1 无限弹药</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Cheats</CategoryName>
+			<FieldName>P2 Unlimited Health</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+			<Hint>P2 无限生命</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Cheats</CategoryName>
+			<FieldName>P2 Unlimited Ammo</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+			<Hint>P2 无限弹药</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Score</CategoryName>
+			<FieldName>Enable Submission</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+			<FieldOptions />
+			<Hint>启用提交</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Score</CategoryName>
+			<FieldName>Enable GUI</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+			<FieldOptions />
+			<Hint>启用图形界面</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Score</CategoryName>
+			<FieldName>Enable Capture</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+			<FieldOptions />
+			<Hint>启用捕获</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>RunBeforeGame</FieldName>
+			<FieldValue>..\..\DemulShooter\HOTDSD.ahk</FieldValue>
+			<FieldType>Text</FieldType>
+		</FieldInformation>
+	</ConfigValues>
+	<JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Test</ButtonName>
+			<InputMapping>Test</InputMapping>
+			<Hint>测试</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Service</ButtonName>
+			<InputMapping>Service1</InputMapping>
+			<Hint>服务</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Xtreme Audio</ButtonName>
+			<InputMapping>P1Button4</InputMapping>
+			<Hint>极限音频</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Rear Cover Eye</ButtonName>
+			<InputMapping>ExtensionOne2</InputMapping>
+			<Hint>后盖感应眼</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Start</ButtonName>
+			<InputMapping>P1ButtonStart</InputMapping>
+			<Hint>玩家1 开始</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Gun X</ButtonName>
+			<InputMapping>Analog0</InputMapping>
+			<AnalogType>AnalogJoystick</AnalogType>
+			<HideWithRawInput>true</HideWithRawInput>
+			<HideWithRelativeAxis>true</HideWithRelativeAxis>
+			<Hint>玩家1 光枪 X轴</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Gun Y</ButtonName>
+			<InputMapping>Analog2</InputMapping>
+			<AnalogType>AnalogJoystickReverse</AnalogType>
+			<HideWithRawInput>true</HideWithRawInput>
+			<HideWithRelativeAxis>true</HideWithRelativeAxis>
+			<Hint>玩家1 光枪 Y轴</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Gun Y Up</ButtonName>
+			<InputMapping>P1RelativeUp</InputMapping>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<HideWithRawInput>true</HideWithRawInput>
+			<Hint>玩家1 光枪 Y轴 上</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Gun Y Down</ButtonName>
+			<InputMapping>P1RelativeDown</InputMapping>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<HideWithRawInput>true</HideWithRawInput>
+			<Hint>玩家1 光枪 Y轴 下</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Gun X Left</ButtonName>
+			<InputMapping>P1RelativeLeft</InputMapping>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<HideWithRawInput>true</HideWithRawInput>
+			<Hint>玩家1 光枪 X轴 左</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Gun X Right</ButtonName>
+			<InputMapping>P1RelativeRight</InputMapping>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<HideWithRawInput>true</HideWithRawInput>
+			<Hint>玩家1 光枪 X轴 右</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Light Gun</ButtonName>
+			<InputMapping>P1LightGun</InputMapping>
+			<HideWithDirectInput>true</HideWithDirectInput>
+			<HideWithXInput>true</HideWithXInput>
+			<Hint>玩家1 光枪</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Gun Trigger</ButtonName>
+			<InputMapping>P1ButtonUp</InputMapping>
+			<Hint>玩家1 光枪扳机</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Sub Trigger</ButtonName>
+			<InputMapping>P1Button1</InputMapping>
+			<Hint>玩家1 副扳机</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Controller Select</ButtonName>
+			<InputMapping>P1ButtonDown</InputMapping>
+			<Hint>玩家1 控制器选择</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 2 Start</ButtonName>
+			<InputMapping>P2ButtonStart</InputMapping>
+			<Hint>玩家2 开始</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 2 Gun X</ButtonName>
+			<InputMapping>Analog4</InputMapping>
+			<AnalogType>AnalogJoystick</AnalogType>
+			<HideWithRawInput>true</HideWithRawInput>
+			<HideWithRelativeAxis>true</HideWithRelativeAxis>
+			<Hint>玩家2 光枪 X轴</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 2 Gun Y</ButtonName>
+			<InputMapping>Analog6</InputMapping>
+			<AnalogType>AnalogJoystickReverse</AnalogType>
+			<HideWithRawInput>true</HideWithRawInput>
+			<HideWithRelativeAxis>true</HideWithRelativeAxis>
+			<Hint>玩家2 光枪 Y轴</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 2 Gun Y Up</ButtonName>
+			<InputMapping>P2RelativeUp</InputMapping>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<HideWithRawInput>true</HideWithRawInput>
+			<Hint>玩家2 光枪 Y轴 上</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 2 Gun Y Down</ButtonName>
+			<InputMapping>P2RelativeDown</InputMapping>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<HideWithRawInput>true</HideWithRawInput>
+			<Hint>玩家2 光枪 Y轴 下</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 2 Gun X Left</ButtonName>
+			<InputMapping>P2RelativeLeft</InputMapping>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<HideWithRawInput>true</HideWithRawInput>
+			<Hint>玩家2 光枪 X轴 左</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 2 Gun X Right</ButtonName>
+			<InputMapping>P2RelativeRight</InputMapping>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<HideWithRawInput>true</HideWithRawInput>
+			<Hint>玩家2 光枪 X轴 右</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 2 Light Gun</ButtonName>
+			<InputMapping>P2LightGun</InputMapping>
+			<HideWithDirectInput>true</HideWithDirectInput>
+			<HideWithXInput>true</HideWithXInput>
+			<Hint>玩家2 光枪</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 2 Gun Trigger</ButtonName>
+			<InputMapping>P2ButtonUp</InputMapping>
+			<Hint>玩家2 光枪扳机</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 2 Sub Trigger</ButtonName>
+			<InputMapping>P2Button1</InputMapping>
+			<Hint>玩家2 副扳机</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 2 Controller Select</ButtonName>
+			<InputMapping>P2ButtonDown</InputMapping>
+			<Hint>玩家2 控制器选择</Hint>
+		</JoystickButtons>
+	</JoystickButtons>
+</GameProfile>

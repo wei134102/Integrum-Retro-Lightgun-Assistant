@@ -1,0 +1,317 @@
+<?xml version='1.0' encoding='utf-8'?>
+<GameProfile>
+	<GamePath>..\..\games\TeknoParrot\shooter\Time Crisis 5\RSLauncher.exe</GamePath>
+	<TestMenuParameter />
+	<TestMenuIsExecutable>false</TestMenuIsExecutable>
+	<ExtraParameters />
+	<TestMenuExtraParameters />
+	<EmulationProfile>TimeCrisis5</EmulationProfile>
+	<GameProfileRevision>19</GameProfileRevision>
+	<HasSeparateTestMode>false</HasSeparateTestMode>
+	<EmulatorType>TeknoParrot</EmulatorType>
+	<ExecutableName>RSLauncher.exe</ExecutableName>
+	<Is64Bit>true</Is64Bit>
+	<InvertedMouseAxis>true</InvertedMouseAxis>
+	<GunGame>true</GunGame>
+	<xAxisMin>0</xAxisMin>
+	<xAxisMax>255</xAxisMax>
+	<yAxisMin>0</yAxisMin>
+	<yAxisMax>255</yAxisMax>
+	<ConfigValues>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Input API</FieldName>
+			<FieldValue>RawInput</FieldValue>
+			<FieldType>Dropdown</FieldType>
+			<FieldOptions>
+				<string>DirectInput</string>
+				<string>XInput</string>
+				<string>RawInput</string>
+			</FieldOptions>
+			<Hint>输入API</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>FreePlay</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+			<Hint>免费游戏</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Crosshair</CategoryName>
+			<FieldName>Enable</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+			<Hint>启用</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Crosshair</CategoryName>
+			<FieldName>Use Custom</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+			<Hint>Place P1.png into TC5\Binaries\Win64 (新增，使用自定义)</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Border</CategoryName>
+			<FieldName>Enable</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+			<Hint>Place Border.png into TC5\Binaries\Win64 (新增，启用)</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Border</CategoryName>
+			<FieldName>Scale</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+			<Hint>Scale image to resolution (新增，缩放)</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Render Hook</FieldName>
+			<FieldValue>Present</FieldValue>
+			<FieldType>Dropdown</FieldType>
+			<FieldOptions>
+				<string>EndScene</string>
+				<string>Present</string>
+			</FieldOptions>
+			<Hint>渲染钩子</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Windowed</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+			<Hint>窗口化</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Use Custom Resolution</FieldName>
+			<FieldValue>1</FieldValue>
+			<FieldType>Bool</FieldType>
+			<Hint>使用自定义分辨率</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Custom Resolution Width</FieldName>
+			<FieldValue>1920</FieldValue>
+			<FieldType>Text</FieldType>
+			<Hint>Default width is 1920. (新增，自定义分辨率宽度)</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Custom Resolution Height</FieldName>
+			<FieldValue>1080</FieldValue>
+			<FieldType>Text</FieldType>
+			<Hint>Default height is 1080. (新增，自定义分辨率高度)</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Player 2</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+			<Hint>For LAN Play, one side has to be Player 2 (新增，玩家 2)</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Player 1 IP</FieldName>
+			<FieldValue>192.168.178.1</FieldValue>
+			<FieldType>Text</FieldType>
+			<Hint>For LAN Play, put in the IP of Player 1 (新增，玩家 1 IP)</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Use Relative Input</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+			<Hint>使用相对输入</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Player 1 Relative Sensitivity</FieldName>
+			<FieldValue>8</FieldValue>
+			<FieldType>Slider</FieldType>
+			<FieldMin>1</FieldMin>
+			<FieldMax>50</FieldMax>
+			<FieldOptions />
+			<Hint>玩家1 相对灵敏度</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Player 2 Relative Sensitivity</FieldName>
+			<FieldValue>8</FieldValue>
+			<FieldType>Slider</FieldType>
+			<FieldMin>1</FieldMin>
+			<FieldMax>50</FieldMax>
+			<FieldOptions />
+			<Hint>玩家2 相对灵敏度</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Arguments</CategoryName>
+			<FieldName>Text Language</FieldName>
+			<FieldValue>English</FieldValue>
+			<FieldType>Dropdown</FieldType>
+			<FieldOptions>
+				<string>English</string>
+				<string>Spanish</string>
+				<string>Portuguese</string>
+				<string>Russian</string>
+				<string>Thai</string>
+				<string>Korean</string>
+				<string>Italian</string>
+				<string>Indonesian</string>
+			</FieldOptions>
+			<Hint>文本语言</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Arguments</CategoryName>
+			<FieldName>Voice Language</FieldName>
+			<FieldValue>English</FieldValue>
+			<FieldType>Dropdown</FieldType>
+			<FieldOptions>
+				<string>English</string>
+				<string>Japanese</string>
+			</FieldOptions>
+			<Hint>语音语言</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Arguments</CategoryName>
+			<FieldName>Custom Arguments</FieldName>
+			<FieldValue />
+			<FieldType>Text</FieldType>
+			<Hint>自定义参数</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Score</CategoryName>
+			<FieldName>Enable Submission</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+			<FieldOptions />
+			<Hint>启用提交</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Score</CategoryName>
+			<FieldName>Enable GUI</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+			<FieldOptions />
+			<Hint>启用图形界面</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Score</CategoryName>
+			<FieldName>Enable Capture</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+			<FieldOptions />
+			<Hint>启用捕获</Hint>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>RunBeforeGame</FieldName>
+			<FieldValue>..\..\DemulShooter\TC5.ahk</FieldValue>
+			<FieldType>Text</FieldType>
+		</FieldInformation>
+	</ConfigValues>
+	<JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Coin</ButtonName>
+			<InputMapping>Coin1</InputMapping>
+			<Hint>投币</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Test</ButtonName>
+			<InputMapping>Test</InputMapping>
+			<Hint>测试</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Service Sw</ButtonName>
+			<InputMapping>Service1</InputMapping>
+			<Hint>服务开关</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Gun Trigger</ButtonName>
+			<InputMapping>P1Button1</InputMapping>
+			<Hint>光枪扳机</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Gun Button</ButtonName>
+			<InputMapping>P1Button2</InputMapping>
+			<Hint>光枪按钮</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Left Pedal</ButtonName>
+			<InputMapping>P1Button3</InputMapping>
+			<Hint>左踏板</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Right Pedal</ButtonName>
+			<InputMapping>P1Button4</InputMapping>
+			<Hint>右踏板</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Up Select Sw</ButtonName>
+			<InputMapping>P2Button1</InputMapping>
+			<Hint>上 选择开关</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Down Select Sw</ButtonName>
+			<InputMapping>P2Button2</InputMapping>
+			<Hint>下 选择开关</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Enter Sw</ButtonName>
+			<InputMapping>P2Button3</InputMapping>
+			<Hint>进入 开关</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Gun X</ButtonName>
+			<InputMapping>Analog0</InputMapping>
+			<AnalogType>AnalogJoystick</AnalogType>
+			<HideWithRawInput>true</HideWithRawInput>
+			<HideWithRelativeAxis>true</HideWithRelativeAxis>
+			<Hint>玩家1 光枪 X轴</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Gun Y</ButtonName>
+			<InputMapping>Analog2</InputMapping>
+			<AnalogType>AnalogJoystickReverse</AnalogType>
+			<HideWithRawInput>true</HideWithRawInput>
+			<HideWithRelativeAxis>true</HideWithRelativeAxis>
+			<Hint>玩家1 光枪 Y轴</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Light Gun</ButtonName>
+			<InputMapping>P1LightGun</InputMapping>
+			<HideWithDirectInput>true</HideWithDirectInput>
+			<HideWithXInput>true</HideWithXInput>
+			<Hint>玩家1 光枪</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Gun Y Up</ButtonName>
+			<InputMapping>P1RelativeUp</InputMapping>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<HideWithRawInput>true</HideWithRawInput>
+			<Hint>玩家1 光枪 Y轴 上</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Gun Y Down</ButtonName>
+			<InputMapping>P1RelativeDown</InputMapping>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<HideWithRawInput>true</HideWithRawInput>
+			<Hint>玩家1 光枪 Y轴 下</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Gun X Left</ButtonName>
+			<InputMapping>P1RelativeLeft</InputMapping>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<HideWithRawInput>true</HideWithRawInput>
+			<Hint>玩家1 光枪 X轴 左</Hint>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Gun X Right</ButtonName>
+			<InputMapping>P1RelativeRight</InputMapping>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<HideWithRawInput>true</HideWithRawInput>
+			<Hint>玩家1 光枪 X轴 右</Hint>
+		</JoystickButtons>
+	</JoystickButtons>
+</GameProfile>

@@ -1,0 +1,724 @@
+<?xml version='1.0' encoding='utf-8'?>
+<GameProfile>
+	<ProfileName>HauntedMuseum</ProfileName>
+	<GameNameInternal>Haunted Museum
+射击光枪-混战博物馆1</GameNameInternal>
+	<GameGenreInternal>Shooter</GameGenreInternal>
+	<GamePath>..\..\games\TeknoParrot\shooter\Haunted Museum\game.exe</GamePath>
+	<TestMenuParameter />
+	<TestMenuIsExecutable>false</TestMenuIsExecutable>
+	<ExtraParameters />
+	<TestMenuExtraParameters />
+	<IconName>Icons/HauntedMuseum.png</IconName>
+	<ResetHint>false</ResetHint>
+	<ConfigValues>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Input API</FieldName>
+			<FieldValue>RawInput</FieldValue>
+			<FieldType>Dropdown</FieldType>
+			<FieldMin>0</FieldMin>
+			<FieldMax>0</FieldMax>
+			<FieldStep>0</FieldStep>
+			<FieldOptions>
+				<string>DirectInput</string>
+				<string>XInput</string>
+				<string>RawInput</string>
+			</FieldOptions>
+			<Hint>输入API</Hint>
+			<UseUnitySorting>false</UseUnitySorting>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Windowed</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+			<FieldMin>0</FieldMin>
+			<FieldMax>0</FieldMax>
+			<FieldStep>0</FieldStep>
+			<FieldOptions />
+			<Hint>窗口化</Hint>
+			<UseUnitySorting>false</UseUnitySorting>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>ResolutionWidth</FieldName>
+			<FieldValue>1920</FieldValue>
+			<FieldType>Text</FieldType>
+			<FieldMin>0</FieldMin>
+			<FieldMax>0</FieldMax>
+			<FieldStep>0</FieldStep>
+			<FieldOptions />
+			<Hint>分辨率宽度</Hint>
+			<UseUnitySorting>false</UseUnitySorting>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>ResolutionHeight</FieldName>
+			<FieldValue>1080</FieldValue>
+			<FieldType>Text</FieldType>
+			<FieldMin>0</FieldMin>
+			<FieldMax>0</FieldMax>
+			<FieldStep>0</FieldStep>
+			<FieldOptions />
+			<Hint>分辨率高度</Hint>
+			<UseUnitySorting>false</UseUnitySorting>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Region</FieldName>
+			<FieldValue>C</FieldValue>
+			<FieldType>Text</FieldType>
+			<FieldMin>0</FieldMin>
+			<FieldMax>0</FieldMax>
+			<FieldStep>0</FieldStep>
+			<FieldOptions />
+			<Hint>Valid options: A C E I (新增，区域)</Hint>
+			<UseUnitySorting>false</UseUnitySorting>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Custom Crosshairs</CategoryName>
+			<FieldName>Enable</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+			<FieldMin>0</FieldMin>
+			<FieldMax>0</FieldMax>
+			<FieldStep>0</FieldStep>
+			<FieldOptions />
+			<Hint>Place P1.png/P2.png into game folder (新增，启用)</Hint>
+			<UseUnitySorting>false</UseUnitySorting>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>Custom Crosshairs</CategoryName>
+			<FieldName>Render Hook</FieldName>
+			<FieldValue>Present</FieldValue>
+			<FieldType>Dropdown</FieldType>
+			<FieldMin>0</FieldMin>
+			<FieldMax>0</FieldMax>
+			<FieldStep>0</FieldStep>
+			<FieldOptions>
+				<string>EndScene</string>
+				<string>Present</string>
+			</FieldOptions>
+			<Hint>渲染钩子</Hint>
+			<UseUnitySorting>false</UseUnitySorting>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Use Relative Input</FieldName>
+			<FieldValue>0</FieldValue>
+			<FieldType>Bool</FieldType>
+			<FieldMin>0</FieldMin>
+			<FieldMax>0</FieldMax>
+			<FieldStep>0</FieldStep>
+			<FieldOptions />
+			<Hint>使用相对输入</Hint>
+			<UseUnitySorting>false</UseUnitySorting>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Player 1 Relative Sensitivity</FieldName>
+			<FieldValue>8</FieldValue>
+			<FieldType>Slider</FieldType>
+			<FieldMin>1</FieldMin>
+			<FieldMax>50</FieldMax>
+			<FieldStep>0</FieldStep>
+			<FieldOptions />
+			<Hint>玩家1 相对灵敏度</Hint>
+			<UseUnitySorting>false</UseUnitySorting>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>Player 2 Relative Sensitivity</FieldName>
+			<FieldValue>8</FieldValue>
+			<FieldType>Slider</FieldType>
+			<FieldMin>1</FieldMin>
+			<FieldMax>50</FieldMax>
+			<FieldStep>0</FieldStep>
+			<FieldOptions />
+			<Hint>玩家2 相对灵敏度</Hint>
+			<UseUnitySorting>false</UseUnitySorting>
+		</FieldInformation>
+		<FieldInformation>
+			<CategoryName>General</CategoryName>
+			<FieldName>RunBeforeGame</FieldName>
+			<FieldValue>..\..\DemulShooter\HauntedMuseum.ahk</FieldValue>
+			<FieldType>Text</FieldType>
+		</FieldInformation>
+	</ConfigValues>
+	<JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Test</ButtonName>
+			<InputMapping>Test</InputMapping>
+			<AnalogType>None</AnalogType>
+			<HideWithDirectInput>false</HideWithDirectInput>
+			<HideWithXInput>false</HideWithXInput>
+			<HideWithRawInput>false</HideWithRawInput>
+			<HideWithKeyboardForAxis>false</HideWithKeyboardForAxis>
+			<HideWithoutKeyboardForAxis>false</HideWithoutKeyboardForAxis>
+			<HideWithRelativeAxis>false</HideWithRelativeAxis>
+			<HideWithoutRelativeAxis>false</HideWithoutRelativeAxis>
+			<Hint>测试</Hint>
+			<HideWithUseDPadForGUN1Stick>false</HideWithUseDPadForGUN1Stick>
+			<HideWithoutUseDPadForGUN1Stick>false</HideWithoutUseDPadForGUN1Stick>
+			<HideWithUseDPadForGUN2Stick>false</HideWithUseDPadForGUN2Stick>
+			<HideWithoutUseDPadForGUN2Stick>false</HideWithoutUseDPadForGUN2Stick>
+			<HideWithUseAnalogAxisToAimGUN1>false</HideWithUseAnalogAxisToAimGUN1>
+			<HideWithoutUseAnalogAxisToAimGUN1>false</HideWithoutUseAnalogAxisToAimGUN1>
+			<HideWithUseAnalogAxisToAimGUN2>false</HideWithUseAnalogAxisToAimGUN2>
+			<HideWithoutUseAnalogAxisToAimGUN2>false</HideWithoutUseAnalogAxisToAimGUN2>
+			<HideWithoutProMode>false</HideWithoutProMode>
+			<HideWithProMode>false</HideWithProMode>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Service</ButtonName>
+			<InputMapping>ExtensionOne4</InputMapping>
+			<AnalogType>None</AnalogType>
+			<HideWithDirectInput>false</HideWithDirectInput>
+			<HideWithXInput>false</HideWithXInput>
+			<HideWithRawInput>false</HideWithRawInput>
+			<HideWithKeyboardForAxis>false</HideWithKeyboardForAxis>
+			<HideWithoutKeyboardForAxis>false</HideWithoutKeyboardForAxis>
+			<HideWithRelativeAxis>false</HideWithRelativeAxis>
+			<HideWithoutRelativeAxis>false</HideWithoutRelativeAxis>
+			<Hint>服务</Hint>
+			<HideWithUseDPadForGUN1Stick>false</HideWithUseDPadForGUN1Stick>
+			<HideWithoutUseDPadForGUN1Stick>false</HideWithoutUseDPadForGUN1Stick>
+			<HideWithUseDPadForGUN2Stick>false</HideWithUseDPadForGUN2Stick>
+			<HideWithoutUseDPadForGUN2Stick>false</HideWithoutUseDPadForGUN2Stick>
+			<HideWithUseAnalogAxisToAimGUN1>false</HideWithUseAnalogAxisToAimGUN1>
+			<HideWithoutUseAnalogAxisToAimGUN1>false</HideWithoutUseAnalogAxisToAimGUN1>
+			<HideWithUseAnalogAxisToAimGUN2>false</HideWithUseAnalogAxisToAimGUN2>
+			<HideWithoutUseAnalogAxisToAimGUN2>false</HideWithoutUseAnalogAxisToAimGUN2>
+			<HideWithoutProMode>false</HideWithoutProMode>
+			<HideWithProMode>false</HideWithProMode>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Coin</ButtonName>
+			<InputMapping>ExtensionOne1</InputMapping>
+			<AnalogType>None</AnalogType>
+			<HideWithDirectInput>false</HideWithDirectInput>
+			<HideWithXInput>false</HideWithXInput>
+			<HideWithRawInput>false</HideWithRawInput>
+			<HideWithKeyboardForAxis>false</HideWithKeyboardForAxis>
+			<HideWithoutKeyboardForAxis>false</HideWithoutKeyboardForAxis>
+			<HideWithRelativeAxis>false</HideWithRelativeAxis>
+			<HideWithoutRelativeAxis>false</HideWithoutRelativeAxis>
+			<Hint>投币</Hint>
+			<HideWithUseDPadForGUN1Stick>false</HideWithUseDPadForGUN1Stick>
+			<HideWithoutUseDPadForGUN1Stick>false</HideWithoutUseDPadForGUN1Stick>
+			<HideWithUseDPadForGUN2Stick>false</HideWithUseDPadForGUN2Stick>
+			<HideWithoutUseDPadForGUN2Stick>false</HideWithoutUseDPadForGUN2Stick>
+			<HideWithUseAnalogAxisToAimGUN1>false</HideWithUseAnalogAxisToAimGUN1>
+			<HideWithoutUseAnalogAxisToAimGUN1>false</HideWithoutUseAnalogAxisToAimGUN1>
+			<HideWithUseAnalogAxisToAimGUN2>false</HideWithUseAnalogAxisToAimGUN2>
+			<HideWithoutUseAnalogAxisToAimGUN2>false</HideWithoutUseAnalogAxisToAimGUN2>
+			<HideWithoutProMode>false</HideWithoutProMode>
+			<HideWithProMode>false</HideWithProMode>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Volume Up</ButtonName>
+			<InputMapping>P2Button5</InputMapping>
+			<AnalogType>None</AnalogType>
+			<HideWithDirectInput>false</HideWithDirectInput>
+			<HideWithXInput>false</HideWithXInput>
+			<HideWithRawInput>false</HideWithRawInput>
+			<HideWithKeyboardForAxis>false</HideWithKeyboardForAxis>
+			<HideWithoutKeyboardForAxis>false</HideWithoutKeyboardForAxis>
+			<HideWithRelativeAxis>false</HideWithRelativeAxis>
+			<HideWithoutRelativeAxis>false</HideWithoutRelativeAxis>
+			<Hint>音量 上</Hint>
+			<HideWithUseDPadForGUN1Stick>false</HideWithUseDPadForGUN1Stick>
+			<HideWithoutUseDPadForGUN1Stick>false</HideWithoutUseDPadForGUN1Stick>
+			<HideWithUseDPadForGUN2Stick>false</HideWithUseDPadForGUN2Stick>
+			<HideWithoutUseDPadForGUN2Stick>false</HideWithoutUseDPadForGUN2Stick>
+			<HideWithUseAnalogAxisToAimGUN1>false</HideWithUseAnalogAxisToAimGUN1>
+			<HideWithoutUseAnalogAxisToAimGUN1>false</HideWithoutUseAnalogAxisToAimGUN1>
+			<HideWithUseAnalogAxisToAimGUN2>false</HideWithUseAnalogAxisToAimGUN2>
+			<HideWithoutUseAnalogAxisToAimGUN2>false</HideWithoutUseAnalogAxisToAimGUN2>
+			<HideWithoutProMode>false</HideWithoutProMode>
+			<HideWithProMode>false</HideWithProMode>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Volume Down</ButtonName>
+			<InputMapping>P2Button6</InputMapping>
+			<AnalogType>None</AnalogType>
+			<HideWithDirectInput>false</HideWithDirectInput>
+			<HideWithXInput>false</HideWithXInput>
+			<HideWithRawInput>false</HideWithRawInput>
+			<HideWithKeyboardForAxis>false</HideWithKeyboardForAxis>
+			<HideWithoutKeyboardForAxis>false</HideWithoutKeyboardForAxis>
+			<HideWithRelativeAxis>false</HideWithRelativeAxis>
+			<HideWithoutRelativeAxis>false</HideWithoutRelativeAxis>
+			<Hint>音量 下</Hint>
+			<HideWithUseDPadForGUN1Stick>false</HideWithUseDPadForGUN1Stick>
+			<HideWithoutUseDPadForGUN1Stick>false</HideWithoutUseDPadForGUN1Stick>
+			<HideWithUseDPadForGUN2Stick>false</HideWithUseDPadForGUN2Stick>
+			<HideWithoutUseDPadForGUN2Stick>false</HideWithoutUseDPadForGUN2Stick>
+			<HideWithUseAnalogAxisToAimGUN1>false</HideWithUseAnalogAxisToAimGUN1>
+			<HideWithoutUseAnalogAxisToAimGUN1>false</HideWithoutUseAnalogAxisToAimGUN1>
+			<HideWithUseAnalogAxisToAimGUN2>false</HideWithUseAnalogAxisToAimGUN2>
+			<HideWithoutUseAnalogAxisToAimGUN2>false</HideWithoutUseAnalogAxisToAimGUN2>
+			<HideWithoutProMode>false</HideWithoutProMode>
+			<HideWithProMode>false</HideWithProMode>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>P1 Start</ButtonName>
+			<InputMapping>P1ButtonUp</InputMapping>
+			<AnalogType>None</AnalogType>
+			<HideWithDirectInput>false</HideWithDirectInput>
+			<HideWithXInput>false</HideWithXInput>
+			<HideWithRawInput>false</HideWithRawInput>
+			<HideWithKeyboardForAxis>false</HideWithKeyboardForAxis>
+			<HideWithoutKeyboardForAxis>false</HideWithoutKeyboardForAxis>
+			<HideWithRelativeAxis>false</HideWithRelativeAxis>
+			<HideWithoutRelativeAxis>false</HideWithoutRelativeAxis>
+			<Hint>玩家1 开始</Hint>
+			<HideWithUseDPadForGUN1Stick>false</HideWithUseDPadForGUN1Stick>
+			<HideWithoutUseDPadForGUN1Stick>false</HideWithoutUseDPadForGUN1Stick>
+			<HideWithUseDPadForGUN2Stick>false</HideWithUseDPadForGUN2Stick>
+			<HideWithoutUseDPadForGUN2Stick>false</HideWithoutUseDPadForGUN2Stick>
+			<HideWithUseAnalogAxisToAimGUN1>false</HideWithUseAnalogAxisToAimGUN1>
+			<HideWithoutUseAnalogAxisToAimGUN1>false</HideWithoutUseAnalogAxisToAimGUN1>
+			<HideWithUseAnalogAxisToAimGUN2>false</HideWithUseAnalogAxisToAimGUN2>
+			<HideWithoutUseAnalogAxisToAimGUN2>false</HideWithoutUseAnalogAxisToAimGUN2>
+			<HideWithoutProMode>false</HideWithoutProMode>
+			<HideWithProMode>false</HideWithProMode>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Gun X</ButtonName>
+			<InputMapping>Analog0</InputMapping>
+			<AnalogType>AnalogJoystick</AnalogType>
+			<HideWithDirectInput>false</HideWithDirectInput>
+			<HideWithXInput>false</HideWithXInput>
+			<HideWithRawInput>true</HideWithRawInput>
+			<HideWithKeyboardForAxis>false</HideWithKeyboardForAxis>
+			<HideWithoutKeyboardForAxis>false</HideWithoutKeyboardForAxis>
+			<HideWithRelativeAxis>true</HideWithRelativeAxis>
+			<HideWithoutRelativeAxis>false</HideWithoutRelativeAxis>
+			<Hint>玩家1 光枪 X轴</Hint>
+			<HideWithUseDPadForGUN1Stick>false</HideWithUseDPadForGUN1Stick>
+			<HideWithoutUseDPadForGUN1Stick>false</HideWithoutUseDPadForGUN1Stick>
+			<HideWithUseDPadForGUN2Stick>false</HideWithUseDPadForGUN2Stick>
+			<HideWithoutUseDPadForGUN2Stick>false</HideWithoutUseDPadForGUN2Stick>
+			<HideWithUseAnalogAxisToAimGUN1>false</HideWithUseAnalogAxisToAimGUN1>
+			<HideWithoutUseAnalogAxisToAimGUN1>false</HideWithoutUseAnalogAxisToAimGUN1>
+			<HideWithUseAnalogAxisToAimGUN2>false</HideWithUseAnalogAxisToAimGUN2>
+			<HideWithoutUseAnalogAxisToAimGUN2>false</HideWithoutUseAnalogAxisToAimGUN2>
+			<HideWithoutProMode>false</HideWithoutProMode>
+			<HideWithProMode>false</HideWithProMode>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Gun Y</ButtonName>
+			<InputMapping>Analog2</InputMapping>
+			<AnalogType>AnalogJoystickReverse</AnalogType>
+			<HideWithDirectInput>false</HideWithDirectInput>
+			<HideWithXInput>false</HideWithXInput>
+			<HideWithRawInput>true</HideWithRawInput>
+			<HideWithKeyboardForAxis>false</HideWithKeyboardForAxis>
+			<HideWithoutKeyboardForAxis>false</HideWithoutKeyboardForAxis>
+			<HideWithRelativeAxis>true</HideWithRelativeAxis>
+			<HideWithoutRelativeAxis>false</HideWithoutRelativeAxis>
+			<Hint>玩家1 光枪 Y轴</Hint>
+			<HideWithUseDPadForGUN1Stick>false</HideWithUseDPadForGUN1Stick>
+			<HideWithoutUseDPadForGUN1Stick>false</HideWithoutUseDPadForGUN1Stick>
+			<HideWithUseDPadForGUN2Stick>false</HideWithUseDPadForGUN2Stick>
+			<HideWithoutUseDPadForGUN2Stick>false</HideWithoutUseDPadForGUN2Stick>
+			<HideWithUseAnalogAxisToAimGUN1>false</HideWithUseAnalogAxisToAimGUN1>
+			<HideWithoutUseAnalogAxisToAimGUN1>false</HideWithoutUseAnalogAxisToAimGUN1>
+			<HideWithUseAnalogAxisToAimGUN2>false</HideWithUseAnalogAxisToAimGUN2>
+			<HideWithoutUseAnalogAxisToAimGUN2>false</HideWithoutUseAnalogAxisToAimGUN2>
+			<HideWithoutProMode>false</HideWithoutProMode>
+			<HideWithProMode>false</HideWithProMode>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Gun Y Up</ButtonName>
+			<InputMapping>P1RelativeUp</InputMapping>
+			<AnalogType>None</AnalogType>
+			<HideWithDirectInput>false</HideWithDirectInput>
+			<HideWithXInput>false</HideWithXInput>
+			<HideWithRawInput>true</HideWithRawInput>
+			<HideWithKeyboardForAxis>false</HideWithKeyboardForAxis>
+			<HideWithoutKeyboardForAxis>false</HideWithoutKeyboardForAxis>
+			<HideWithRelativeAxis>false</HideWithRelativeAxis>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<Hint>玩家1 光枪 Y轴 上</Hint>
+			<HideWithUseDPadForGUN1Stick>false</HideWithUseDPadForGUN1Stick>
+			<HideWithoutUseDPadForGUN1Stick>false</HideWithoutUseDPadForGUN1Stick>
+			<HideWithUseDPadForGUN2Stick>false</HideWithUseDPadForGUN2Stick>
+			<HideWithoutUseDPadForGUN2Stick>false</HideWithoutUseDPadForGUN2Stick>
+			<HideWithUseAnalogAxisToAimGUN1>false</HideWithUseAnalogAxisToAimGUN1>
+			<HideWithoutUseAnalogAxisToAimGUN1>false</HideWithoutUseAnalogAxisToAimGUN1>
+			<HideWithUseAnalogAxisToAimGUN2>false</HideWithUseAnalogAxisToAimGUN2>
+			<HideWithoutUseAnalogAxisToAimGUN2>false</HideWithoutUseAnalogAxisToAimGUN2>
+			<HideWithoutProMode>false</HideWithoutProMode>
+			<HideWithProMode>false</HideWithProMode>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Gun Y Down</ButtonName>
+			<InputMapping>P1RelativeDown</InputMapping>
+			<AnalogType>None</AnalogType>
+			<HideWithDirectInput>false</HideWithDirectInput>
+			<HideWithXInput>false</HideWithXInput>
+			<HideWithRawInput>true</HideWithRawInput>
+			<HideWithKeyboardForAxis>false</HideWithKeyboardForAxis>
+			<HideWithoutKeyboardForAxis>false</HideWithoutKeyboardForAxis>
+			<HideWithRelativeAxis>false</HideWithRelativeAxis>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<Hint>玩家1 光枪 Y轴 下</Hint>
+			<HideWithUseDPadForGUN1Stick>false</HideWithUseDPadForGUN1Stick>
+			<HideWithoutUseDPadForGUN1Stick>false</HideWithoutUseDPadForGUN1Stick>
+			<HideWithUseDPadForGUN2Stick>false</HideWithUseDPadForGUN2Stick>
+			<HideWithoutUseDPadForGUN2Stick>false</HideWithoutUseDPadForGUN2Stick>
+			<HideWithUseAnalogAxisToAimGUN1>false</HideWithUseAnalogAxisToAimGUN1>
+			<HideWithoutUseAnalogAxisToAimGUN1>false</HideWithoutUseAnalogAxisToAimGUN1>
+			<HideWithUseAnalogAxisToAimGUN2>false</HideWithUseAnalogAxisToAimGUN2>
+			<HideWithoutUseAnalogAxisToAimGUN2>false</HideWithoutUseAnalogAxisToAimGUN2>
+			<HideWithoutProMode>false</HideWithoutProMode>
+			<HideWithProMode>false</HideWithProMode>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Gun X Left</ButtonName>
+			<InputMapping>P1RelativeLeft</InputMapping>
+			<AnalogType>None</AnalogType>
+			<HideWithDirectInput>false</HideWithDirectInput>
+			<HideWithXInput>false</HideWithXInput>
+			<HideWithRawInput>true</HideWithRawInput>
+			<HideWithKeyboardForAxis>false</HideWithKeyboardForAxis>
+			<HideWithoutKeyboardForAxis>false</HideWithoutKeyboardForAxis>
+			<HideWithRelativeAxis>false</HideWithRelativeAxis>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<Hint>玩家1 光枪 X轴 左</Hint>
+			<HideWithUseDPadForGUN1Stick>false</HideWithUseDPadForGUN1Stick>
+			<HideWithoutUseDPadForGUN1Stick>false</HideWithoutUseDPadForGUN1Stick>
+			<HideWithUseDPadForGUN2Stick>false</HideWithUseDPadForGUN2Stick>
+			<HideWithoutUseDPadForGUN2Stick>false</HideWithoutUseDPadForGUN2Stick>
+			<HideWithUseAnalogAxisToAimGUN1>false</HideWithUseAnalogAxisToAimGUN1>
+			<HideWithoutUseAnalogAxisToAimGUN1>false</HideWithoutUseAnalogAxisToAimGUN1>
+			<HideWithUseAnalogAxisToAimGUN2>false</HideWithUseAnalogAxisToAimGUN2>
+			<HideWithoutUseAnalogAxisToAimGUN2>false</HideWithoutUseAnalogAxisToAimGUN2>
+			<HideWithoutProMode>false</HideWithoutProMode>
+			<HideWithProMode>false</HideWithProMode>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Gun X Right</ButtonName>
+			<InputMapping>P1RelativeRight</InputMapping>
+			<AnalogType>None</AnalogType>
+			<HideWithDirectInput>false</HideWithDirectInput>
+			<HideWithXInput>false</HideWithXInput>
+			<HideWithRawInput>true</HideWithRawInput>
+			<HideWithKeyboardForAxis>false</HideWithKeyboardForAxis>
+			<HideWithoutKeyboardForAxis>false</HideWithoutKeyboardForAxis>
+			<HideWithRelativeAxis>false</HideWithRelativeAxis>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<Hint>玩家1 光枪 X轴 右</Hint>
+			<HideWithUseDPadForGUN1Stick>false</HideWithUseDPadForGUN1Stick>
+			<HideWithoutUseDPadForGUN1Stick>false</HideWithoutUseDPadForGUN1Stick>
+			<HideWithUseDPadForGUN2Stick>false</HideWithUseDPadForGUN2Stick>
+			<HideWithoutUseDPadForGUN2Stick>false</HideWithoutUseDPadForGUN2Stick>
+			<HideWithUseAnalogAxisToAimGUN1>false</HideWithUseAnalogAxisToAimGUN1>
+			<HideWithoutUseAnalogAxisToAimGUN1>false</HideWithoutUseAnalogAxisToAimGUN1>
+			<HideWithUseAnalogAxisToAimGUN2>false</HideWithUseAnalogAxisToAimGUN2>
+			<HideWithoutUseAnalogAxisToAimGUN2>false</HideWithoutUseAnalogAxisToAimGUN2>
+			<HideWithoutProMode>false</HideWithoutProMode>
+			<HideWithProMode>false</HideWithProMode>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Light Gun</ButtonName>
+			<InputMapping>P1LightGun</InputMapping>
+			<AnalogType>None</AnalogType>
+			<HideWithDirectInput>true</HideWithDirectInput>
+			<HideWithXInput>true</HideWithXInput>
+			<HideWithRawInput>false</HideWithRawInput>
+			<HideWithKeyboardForAxis>false</HideWithKeyboardForAxis>
+			<HideWithoutKeyboardForAxis>false</HideWithoutKeyboardForAxis>
+			<HideWithRelativeAxis>false</HideWithRelativeAxis>
+			<HideWithoutRelativeAxis>false</HideWithoutRelativeAxis>
+			<Hint>玩家1 光枪</Hint>
+			<HideWithUseDPadForGUN1Stick>false</HideWithUseDPadForGUN1Stick>
+			<HideWithoutUseDPadForGUN1Stick>false</HideWithoutUseDPadForGUN1Stick>
+			<HideWithUseDPadForGUN2Stick>false</HideWithUseDPadForGUN2Stick>
+			<HideWithoutUseDPadForGUN2Stick>false</HideWithoutUseDPadForGUN2Stick>
+			<HideWithUseAnalogAxisToAimGUN1>false</HideWithUseAnalogAxisToAimGUN1>
+			<HideWithoutUseAnalogAxisToAimGUN1>false</HideWithoutUseAnalogAxisToAimGUN1>
+			<HideWithUseAnalogAxisToAimGUN2>false</HideWithUseAnalogAxisToAimGUN2>
+			<HideWithoutUseAnalogAxisToAimGUN2>false</HideWithoutUseAnalogAxisToAimGUN2>
+			<HideWithoutProMode>false</HideWithoutProMode>
+			<HideWithProMode>false</HideWithProMode>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 1 Trigger</ButtonName>
+			<InputMapping>P2Button1</InputMapping>
+			<AnalogType>None</AnalogType>
+			<HideWithDirectInput>false</HideWithDirectInput>
+			<HideWithXInput>false</HideWithXInput>
+			<HideWithRawInput>false</HideWithRawInput>
+			<HideWithKeyboardForAxis>false</HideWithKeyboardForAxis>
+			<HideWithoutKeyboardForAxis>false</HideWithoutKeyboardForAxis>
+			<HideWithRelativeAxis>false</HideWithRelativeAxis>
+			<HideWithoutRelativeAxis>false</HideWithoutRelativeAxis>
+			<Hint>玩家1 扳机</Hint>
+			<HideWithUseDPadForGUN1Stick>false</HideWithUseDPadForGUN1Stick>
+			<HideWithoutUseDPadForGUN1Stick>false</HideWithoutUseDPadForGUN1Stick>
+			<HideWithUseDPadForGUN2Stick>false</HideWithUseDPadForGUN2Stick>
+			<HideWithoutUseDPadForGUN2Stick>false</HideWithoutUseDPadForGUN2Stick>
+			<HideWithUseAnalogAxisToAimGUN1>false</HideWithUseAnalogAxisToAimGUN1>
+			<HideWithoutUseAnalogAxisToAimGUN1>false</HideWithoutUseAnalogAxisToAimGUN1>
+			<HideWithUseAnalogAxisToAimGUN2>false</HideWithUseAnalogAxisToAimGUN2>
+			<HideWithoutUseAnalogAxisToAimGUN2>false</HideWithoutUseAnalogAxisToAimGUN2>
+			<HideWithoutProMode>false</HideWithoutProMode>
+			<HideWithProMode>false</HideWithProMode>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>P2 Start</ButtonName>
+			<InputMapping>P1ButtonDown</InputMapping>
+			<AnalogType>None</AnalogType>
+			<HideWithDirectInput>false</HideWithDirectInput>
+			<HideWithXInput>false</HideWithXInput>
+			<HideWithRawInput>false</HideWithRawInput>
+			<HideWithKeyboardForAxis>false</HideWithKeyboardForAxis>
+			<HideWithoutKeyboardForAxis>false</HideWithoutKeyboardForAxis>
+			<HideWithRelativeAxis>false</HideWithRelativeAxis>
+			<HideWithoutRelativeAxis>false</HideWithoutRelativeAxis>
+			<Hint>玩家2 开始</Hint>
+			<HideWithUseDPadForGUN1Stick>false</HideWithUseDPadForGUN1Stick>
+			<HideWithoutUseDPadForGUN1Stick>false</HideWithoutUseDPadForGUN1Stick>
+			<HideWithUseDPadForGUN2Stick>false</HideWithUseDPadForGUN2Stick>
+			<HideWithoutUseDPadForGUN2Stick>false</HideWithoutUseDPadForGUN2Stick>
+			<HideWithUseAnalogAxisToAimGUN1>false</HideWithUseAnalogAxisToAimGUN1>
+			<HideWithoutUseAnalogAxisToAimGUN1>false</HideWithoutUseAnalogAxisToAimGUN1>
+			<HideWithUseAnalogAxisToAimGUN2>false</HideWithUseAnalogAxisToAimGUN2>
+			<HideWithoutUseAnalogAxisToAimGUN2>false</HideWithoutUseAnalogAxisToAimGUN2>
+			<HideWithoutProMode>false</HideWithoutProMode>
+			<HideWithProMode>false</HideWithProMode>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 2 Gun X</ButtonName>
+			<InputMapping>Analog4</InputMapping>
+			<AnalogType>AnalogJoystick</AnalogType>
+			<HideWithDirectInput>false</HideWithDirectInput>
+			<HideWithXInput>false</HideWithXInput>
+			<HideWithRawInput>true</HideWithRawInput>
+			<HideWithKeyboardForAxis>false</HideWithKeyboardForAxis>
+			<HideWithoutKeyboardForAxis>false</HideWithoutKeyboardForAxis>
+			<HideWithRelativeAxis>true</HideWithRelativeAxis>
+			<HideWithoutRelativeAxis>false</HideWithoutRelativeAxis>
+			<Hint>玩家2 光枪 X轴</Hint>
+			<HideWithUseDPadForGUN1Stick>false</HideWithUseDPadForGUN1Stick>
+			<HideWithoutUseDPadForGUN1Stick>false</HideWithoutUseDPadForGUN1Stick>
+			<HideWithUseDPadForGUN2Stick>false</HideWithUseDPadForGUN2Stick>
+			<HideWithoutUseDPadForGUN2Stick>false</HideWithoutUseDPadForGUN2Stick>
+			<HideWithUseAnalogAxisToAimGUN1>false</HideWithUseAnalogAxisToAimGUN1>
+			<HideWithoutUseAnalogAxisToAimGUN1>false</HideWithoutUseAnalogAxisToAimGUN1>
+			<HideWithUseAnalogAxisToAimGUN2>false</HideWithUseAnalogAxisToAimGUN2>
+			<HideWithoutUseAnalogAxisToAimGUN2>false</HideWithoutUseAnalogAxisToAimGUN2>
+			<HideWithoutProMode>false</HideWithoutProMode>
+			<HideWithProMode>false</HideWithProMode>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 2 Gun Y</ButtonName>
+			<InputMapping>Analog6</InputMapping>
+			<AnalogType>AnalogJoystickReverse</AnalogType>
+			<HideWithDirectInput>false</HideWithDirectInput>
+			<HideWithXInput>false</HideWithXInput>
+			<HideWithRawInput>true</HideWithRawInput>
+			<HideWithKeyboardForAxis>false</HideWithKeyboardForAxis>
+			<HideWithoutKeyboardForAxis>false</HideWithoutKeyboardForAxis>
+			<HideWithRelativeAxis>true</HideWithRelativeAxis>
+			<HideWithoutRelativeAxis>false</HideWithoutRelativeAxis>
+			<Hint>玩家2 光枪 Y轴</Hint>
+			<HideWithUseDPadForGUN1Stick>false</HideWithUseDPadForGUN1Stick>
+			<HideWithoutUseDPadForGUN1Stick>false</HideWithoutUseDPadForGUN1Stick>
+			<HideWithUseDPadForGUN2Stick>false</HideWithUseDPadForGUN2Stick>
+			<HideWithoutUseDPadForGUN2Stick>false</HideWithoutUseDPadForGUN2Stick>
+			<HideWithUseAnalogAxisToAimGUN1>false</HideWithUseAnalogAxisToAimGUN1>
+			<HideWithoutUseAnalogAxisToAimGUN1>false</HideWithoutUseAnalogAxisToAimGUN1>
+			<HideWithUseAnalogAxisToAimGUN2>false</HideWithUseAnalogAxisToAimGUN2>
+			<HideWithoutUseAnalogAxisToAimGUN2>false</HideWithoutUseAnalogAxisToAimGUN2>
+			<HideWithoutProMode>false</HideWithoutProMode>
+			<HideWithProMode>false</HideWithProMode>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 2 Gun Y Up</ButtonName>
+			<InputMapping>P2RelativeUp</InputMapping>
+			<AnalogType>None</AnalogType>
+			<HideWithDirectInput>false</HideWithDirectInput>
+			<HideWithXInput>false</HideWithXInput>
+			<HideWithRawInput>true</HideWithRawInput>
+			<HideWithKeyboardForAxis>false</HideWithKeyboardForAxis>
+			<HideWithoutKeyboardForAxis>false</HideWithoutKeyboardForAxis>
+			<HideWithRelativeAxis>false</HideWithRelativeAxis>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<Hint>玩家2 光枪 Y轴 上</Hint>
+			<HideWithUseDPadForGUN1Stick>false</HideWithUseDPadForGUN1Stick>
+			<HideWithoutUseDPadForGUN1Stick>false</HideWithoutUseDPadForGUN1Stick>
+			<HideWithUseDPadForGUN2Stick>false</HideWithUseDPadForGUN2Stick>
+			<HideWithoutUseDPadForGUN2Stick>false</HideWithoutUseDPadForGUN2Stick>
+			<HideWithUseAnalogAxisToAimGUN1>false</HideWithUseAnalogAxisToAimGUN1>
+			<HideWithoutUseAnalogAxisToAimGUN1>false</HideWithoutUseAnalogAxisToAimGUN1>
+			<HideWithUseAnalogAxisToAimGUN2>false</HideWithUseAnalogAxisToAimGUN2>
+			<HideWithoutUseAnalogAxisToAimGUN2>false</HideWithoutUseAnalogAxisToAimGUN2>
+			<HideWithoutProMode>false</HideWithoutProMode>
+			<HideWithProMode>false</HideWithProMode>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 2 Gun Y Down</ButtonName>
+			<InputMapping>P2RelativeDown</InputMapping>
+			<AnalogType>None</AnalogType>
+			<HideWithDirectInput>false</HideWithDirectInput>
+			<HideWithXInput>false</HideWithXInput>
+			<HideWithRawInput>true</HideWithRawInput>
+			<HideWithKeyboardForAxis>false</HideWithKeyboardForAxis>
+			<HideWithoutKeyboardForAxis>false</HideWithoutKeyboardForAxis>
+			<HideWithRelativeAxis>false</HideWithRelativeAxis>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<Hint>玩家2 光枪 Y轴 下</Hint>
+			<HideWithUseDPadForGUN1Stick>false</HideWithUseDPadForGUN1Stick>
+			<HideWithoutUseDPadForGUN1Stick>false</HideWithoutUseDPadForGUN1Stick>
+			<HideWithUseDPadForGUN2Stick>false</HideWithUseDPadForGUN2Stick>
+			<HideWithoutUseDPadForGUN2Stick>false</HideWithoutUseDPadForGUN2Stick>
+			<HideWithUseAnalogAxisToAimGUN1>false</HideWithUseAnalogAxisToAimGUN1>
+			<HideWithoutUseAnalogAxisToAimGUN1>false</HideWithoutUseAnalogAxisToAimGUN1>
+			<HideWithUseAnalogAxisToAimGUN2>false</HideWithUseAnalogAxisToAimGUN2>
+			<HideWithoutUseAnalogAxisToAimGUN2>false</HideWithoutUseAnalogAxisToAimGUN2>
+			<HideWithoutProMode>false</HideWithoutProMode>
+			<HideWithProMode>false</HideWithProMode>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 2 Gun X Left</ButtonName>
+			<InputMapping>P2RelativeLeft</InputMapping>
+			<AnalogType>None</AnalogType>
+			<HideWithDirectInput>false</HideWithDirectInput>
+			<HideWithXInput>false</HideWithXInput>
+			<HideWithRawInput>true</HideWithRawInput>
+			<HideWithKeyboardForAxis>false</HideWithKeyboardForAxis>
+			<HideWithoutKeyboardForAxis>false</HideWithoutKeyboardForAxis>
+			<HideWithRelativeAxis>false</HideWithRelativeAxis>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<Hint>玩家2 光枪 X轴 左</Hint>
+			<HideWithUseDPadForGUN1Stick>false</HideWithUseDPadForGUN1Stick>
+			<HideWithoutUseDPadForGUN1Stick>false</HideWithoutUseDPadForGUN1Stick>
+			<HideWithUseDPadForGUN2Stick>false</HideWithUseDPadForGUN2Stick>
+			<HideWithoutUseDPadForGUN2Stick>false</HideWithoutUseDPadForGUN2Stick>
+			<HideWithUseAnalogAxisToAimGUN1>false</HideWithUseAnalogAxisToAimGUN1>
+			<HideWithoutUseAnalogAxisToAimGUN1>false</HideWithoutUseAnalogAxisToAimGUN1>
+			<HideWithUseAnalogAxisToAimGUN2>false</HideWithUseAnalogAxisToAimGUN2>
+			<HideWithoutUseAnalogAxisToAimGUN2>false</HideWithoutUseAnalogAxisToAimGUN2>
+			<HideWithoutProMode>false</HideWithoutProMode>
+			<HideWithProMode>false</HideWithProMode>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 2 Gun X Right</ButtonName>
+			<InputMapping>P2RelativeRight</InputMapping>
+			<AnalogType>None</AnalogType>
+			<HideWithDirectInput>false</HideWithDirectInput>
+			<HideWithXInput>false</HideWithXInput>
+			<HideWithRawInput>true</HideWithRawInput>
+			<HideWithKeyboardForAxis>false</HideWithKeyboardForAxis>
+			<HideWithoutKeyboardForAxis>false</HideWithoutKeyboardForAxis>
+			<HideWithRelativeAxis>false</HideWithRelativeAxis>
+			<HideWithoutRelativeAxis>true</HideWithoutRelativeAxis>
+			<Hint>玩家2 光枪 X轴 右</Hint>
+			<HideWithUseDPadForGUN1Stick>false</HideWithUseDPadForGUN1Stick>
+			<HideWithoutUseDPadForGUN1Stick>false</HideWithoutUseDPadForGUN1Stick>
+			<HideWithUseDPadForGUN2Stick>false</HideWithUseDPadForGUN2Stick>
+			<HideWithoutUseDPadForGUN2Stick>false</HideWithoutUseDPadForGUN2Stick>
+			<HideWithUseAnalogAxisToAimGUN1>false</HideWithUseAnalogAxisToAimGUN1>
+			<HideWithoutUseAnalogAxisToAimGUN1>false</HideWithoutUseAnalogAxisToAimGUN1>
+			<HideWithUseAnalogAxisToAimGUN2>false</HideWithUseAnalogAxisToAimGUN2>
+			<HideWithoutUseAnalogAxisToAimGUN2>false</HideWithoutUseAnalogAxisToAimGUN2>
+			<HideWithoutProMode>false</HideWithoutProMode>
+			<HideWithProMode>false</HideWithProMode>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 2 Light Gun</ButtonName>
+			<InputMapping>P2LightGun</InputMapping>
+			<AnalogType>None</AnalogType>
+			<HideWithDirectInput>true</HideWithDirectInput>
+			<HideWithXInput>true</HideWithXInput>
+			<HideWithRawInput>false</HideWithRawInput>
+			<HideWithKeyboardForAxis>false</HideWithKeyboardForAxis>
+			<HideWithoutKeyboardForAxis>false</HideWithoutKeyboardForAxis>
+			<HideWithRelativeAxis>false</HideWithRelativeAxis>
+			<HideWithoutRelativeAxis>false</HideWithoutRelativeAxis>
+			<Hint>玩家2 光枪</Hint>
+			<HideWithUseDPadForGUN1Stick>false</HideWithUseDPadForGUN1Stick>
+			<HideWithoutUseDPadForGUN1Stick>false</HideWithoutUseDPadForGUN1Stick>
+			<HideWithUseDPadForGUN2Stick>false</HideWithUseDPadForGUN2Stick>
+			<HideWithoutUseDPadForGUN2Stick>false</HideWithoutUseDPadForGUN2Stick>
+			<HideWithUseAnalogAxisToAimGUN1>false</HideWithUseAnalogAxisToAimGUN1>
+			<HideWithoutUseAnalogAxisToAimGUN1>false</HideWithoutUseAnalogAxisToAimGUN1>
+			<HideWithUseAnalogAxisToAimGUN2>false</HideWithUseAnalogAxisToAimGUN2>
+			<HideWithoutUseAnalogAxisToAimGUN2>false</HideWithoutUseAnalogAxisToAimGUN2>
+			<HideWithoutProMode>false</HideWithoutProMode>
+			<HideWithProMode>false</HideWithProMode>
+		</JoystickButtons>
+		<JoystickButtons>
+			<ButtonName>Player 2 Trigger</ButtonName>
+			<InputMapping>P2Button3</InputMapping>
+			<AnalogType>None</AnalogType>
+			<HideWithDirectInput>false</HideWithDirectInput>
+			<HideWithXInput>false</HideWithXInput>
+			<HideWithRawInput>false</HideWithRawInput>
+			<HideWithKeyboardForAxis>false</HideWithKeyboardForAxis>
+			<HideWithoutKeyboardForAxis>false</HideWithoutKeyboardForAxis>
+			<HideWithRelativeAxis>false</HideWithRelativeAxis>
+			<HideWithoutRelativeAxis>false</HideWithoutRelativeAxis>
+			<Hint>玩家2 扳机</Hint>
+			<HideWithUseDPadForGUN1Stick>false</HideWithUseDPadForGUN1Stick>
+			<HideWithoutUseDPadForGUN1Stick>false</HideWithoutUseDPadForGUN1Stick>
+			<HideWithUseDPadForGUN2Stick>false</HideWithUseDPadForGUN2Stick>
+			<HideWithoutUseDPadForGUN2Stick>false</HideWithoutUseDPadForGUN2Stick>
+			<HideWithUseAnalogAxisToAimGUN1>false</HideWithUseAnalogAxisToAimGUN1>
+			<HideWithoutUseAnalogAxisToAimGUN1>false</HideWithoutUseAnalogAxisToAimGUN1>
+			<HideWithUseAnalogAxisToAimGUN2>false</HideWithUseAnalogAxisToAimGUN2>
+			<HideWithoutUseAnalogAxisToAimGUN2>false</HideWithoutUseAnalogAxisToAimGUN2>
+			<HideWithoutProMode>false</HideWithoutProMode>
+			<HideWithProMode>false</HideWithProMode>
+		</JoystickButtons>
+	</JoystickButtons>
+	<EmulationProfile>HauntedMuseum</EmulationProfile>
+	<GameProfileRevision>5</GameProfileRevision>
+	<HasSeparateTestMode>false</HasSeparateTestMode>
+	<Is64Bit>false</Is64Bit>
+	<TestExecIs64Bit>false</TestExecIs64Bit>
+	<EmulatorType>OpenParrot</EmulatorType>
+	<Patreon>false</Patreon>
+	<RequiresAdmin>true</RequiresAdmin>
+	<msysType>0</msysType>
+	<InvertedMouseAxis>true</InvertedMouseAxis>
+	<GunGame>true</GunGame>
+	<DevOnly>false</DevOnly>
+	<ExecutableName>Game.exe</ExecutableName>
+	<HasTwoExecutables>false</HasTwoExecutables>
+	<LaunchSecondExecutableFirst>false</LaunchSecondExecutableFirst>
+	<GamePath2 />
+	<xAxisMin>0</xAxisMin>
+	<xAxisMax>255</xAxisMax>
+	<yAxisMin>0</yAxisMin>
+	<yAxisMax>255</yAxisMax>
+	<GasAxisMin>0</GasAxisMin>
+	<GasAxisMax>255</GasAxisMax>
+	<OnlineProfileURL />
+	<IsLegacy>false</IsLegacy>
+	<HasTpoSupport>false</HasTpoSupport>
+	<IsTpoExclusive>false</IsTpoExclusive>
+	<RequiresBepInEx>false</RequiresBepInEx>
+	<LaunchMinimized>false</LaunchMinimized>
+	<LaunchSecondExecutableMinimized>false</LaunchSecondExecutableMinimized>
+	<OnlineIdFieldName />
+	<OnlineIdType>None</OnlineIdType>
+	<Requires4GBPatch>false</Requires4GBPatch>
+	<Rotary1Sensitivity>1</Rotary1Sensitivity>
+	<Rotary2Sensitivity>1</Rotary2Sensitivity>
+	<Rotary3Sensitivity>1</Rotary3Sensitivity>
+	<Rotary4Sensitivity>1</Rotary4Sensitivity>
+	<Rotary1Increment>5</Rotary1Increment>
+	<Rotary2Increment>5</Rotary2Increment>
+	<Rotary3Increment>5</Rotary3Increment>
+	<Rotary4Increment>5</Rotary4Increment>
+	<UseRemoteThread>false</UseRemoteThread>
+	<UseDirectionalPresses>true</UseDirectionalPresses>
+	<GameVersion />
+	<AllowSettingSync>false</AllowSettingSync>
+</GameProfile>
